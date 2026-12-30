@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "tacticalarsenal",
+  "version": "${version}",
+  "name": "Tactical Arsenal",
+  "description": "A survival-friendly arsenal of firearms, ammunition and tactical throwables.",
+  "authors": ["OpenAI"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.tacticalarsenal.TacticalArsenal"],
+    "client": ["com.tacticalarsenal.TacticalArsenalClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "item.tacticalarsenal.rifle_round": "Rifle Round",
+  "item.tacticalarsenal.sniper_rifle": "Longshot Sniper",
+  "item.tacticalarsenal.ak47": "AK-47",
+  "item.tacticalarsenal.desert_eagle": "Desert Eagle",
+  "item.tacticalarsenal.smoke_grenade": "Smoke Grenade",
+  "item.tacticalarsenal.molotov": "Molotov",
+  "item.tacticalarsenal.frag_grenade": "Frag Grenade",
+  "key.tacticalarsenal.reload": "Reload weapon",
+  "key.tacticalarsenal.scope": "Toggle sniper scope",
+  "key.category.tacticalarsenal.weapons": "Tactical Arsenal"
+}

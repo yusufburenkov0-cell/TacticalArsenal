@@ -1,0 +1,12 @@
+{
+  "item.tacticalarsenal.rifle_round": "Винтовочный патрон",
+  "item.tacticalarsenal.sniper_rifle": "Снайперская винтовка «Дальнобой»",
+  "item.tacticalarsenal.ak47": "АК-47",
+  "item.tacticalarsenal.desert_eagle": "Desert Eagle",
+  "item.tacticalarsenal.smoke_grenade": "Дымовая граната",
+  "item.tacticalarsenal.molotov": "Коктейль Молотова",
+  "item.tacticalarsenal.frag_grenade": "Осколочная граната",
+  "key.tacticalarsenal.reload": "Перезарядить оружие",
+  "key.tacticalarsenal.scope": "Включить/выключить оптику",
+  "key.category.tacticalarsenal.weapons": "Tactical Arsenal"
+}
